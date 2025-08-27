@@ -1,0 +1,1 @@
+# -name-market-data-description-Next.js-TypeScript-application-for-market-data-services-private-true-
